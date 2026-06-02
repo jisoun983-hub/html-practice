@@ -1,0 +1,45 @@
+.box {
+  border: 50px solid #e74c3c;
+  width: 200px;
+  padding: 50px;
+  margin-bottom: 20px;
+}
+
+.green {
+  border-color: #2ecc71;
+}
+
+.blue {
+  border-color: #3498db;
+}
+
+.challenge2 {
+  padding-left: 10%;
+}
+
+h1 {
+  color: #9b59b6;
+}
+
+p {
+  font-size: 16px;
+  font-family: Verdana;
+  font-style: italic;
+}
+
+.sub-header {
+  color: #2980b9;
+}
+
+p::first-letter {
+  font-size: 200%;
+  color: #2980b9;
+}
+
+h1::before {
+  content: "Topic: ";
+}
+
+.challenge2 h1:first-of-type {
+  text-align: center;
+}
